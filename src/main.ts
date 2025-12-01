@@ -1,24 +1,30 @@
 import './style.css'
-import typescriptLogo from './typescript.svg'
-import viteLogo from '/vite.svg'
-import { setupCounter } from './counter.ts'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
-  <div>
-    <a href="https://vite.dev" target="_blank">
-      <img src="${viteLogo}" class="logo" alt="Vite logo" />
-    </a>
-    <a href="https://www.typescriptlang.org/" target="_blank">
-      <img src="${typescriptLogo}" class="logo vanilla" alt="TypeScript logo" />
-    </a>
-    <h1>Vite + TypeScript</h1>
-    <div class="card">
-      <button id="counter" type="button"></button>
-    </div>
-    <p class="read-the-docs">
-      Click on the Vite and TypeScript logos to learn more
-    </p>
-  </div>
+  <header>
+    <a class="main-header" href="https://adventofcode.com/">Advent of code</a>
+    <a class="subheader" href="https://adventofcode.com/2025">2025</a>
+    <span>Mateusz Buchajewicz <span class="stars">2*</span></span>
+  </header>
+  
+  <main>
+    <ul>
+        <li>Day 1: 
+            <span class="stars">**</span>
+            <a href="https://github.com/therrlupardo/advent-of-code-2025/blob/main/src/day-1/day1.ts">[Solution]</a>
+        </li>
+        <li>Day 2: <span class="stars"></span></li>
+        <li>Day 3: <span class="stars"></span></li>
+        <li>Day 4: <span class="stars"></span></li>
+        <li>Day 5: <span class="stars"></span></li>
+        <li>Day 6: <span class="stars"></span></li>
+        <li>Day 7: <span class="stars"></span></li>
+        <li>Day 8: <span class="stars"></span></li>
+        <li>Day 9: <span class="stars"></span></li>
+        <li>Day 10: <span class="stars"></span></li>
+        <li>Day 11: <span class="stars"></span></li>
+        <li>Day 12: <span class="stars"></span></li>
+    </ul>
+  </main>
 `
 
-setupCounter(document.querySelector<HTMLButtonElement>('#counter')!)
