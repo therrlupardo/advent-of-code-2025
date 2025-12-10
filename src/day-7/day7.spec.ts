@@ -165,7 +165,7 @@ const FULL_INPUT = `
 .............................................................................................................................................
 `
 
-describe('Day 6', () => {
+describe('Day 7', () => {
     describe('Task 1', () => {
         it('should solve test data', () => {
             expect(solveTask1(TEST_INPUT)).toBe(21)
