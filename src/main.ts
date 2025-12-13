@@ -4,7 +4,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <header>
     <a class="main-header" href="https://adventofcode.com/">Advent of code</a>
     <a class="subheader" href="https://adventofcode.com/2025">2025</a>
-    <span>Mateusz Buchajewicz <span class="stars">18*</span></span>
+    <span>Mateusz Buchajewicz <span class="stars">20*</span></span>
   </header>
   
   <main>
@@ -46,7 +46,10 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
             <span class="stars">**</span>
             <a href="https://github.com/therrlupardo/advent-of-code-2025/blob/main/src/day-9/day9.ts">[Solution]</a>
         </li>
-        <li>Day 10:</li>
+        <li>Day 10:
+            <span class="stars">**</span>
+            <a href="https://github.com/therrlupardo/advent-of-code-2025/blob/main/src/day-10/day10.ts">[Solution]</a>
+        </li>
         <li>Day 11:</li>
         <li>Day 12:</li>
     </ul>
