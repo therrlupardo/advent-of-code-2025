@@ -199,7 +199,7 @@ describe('Day 9', () => {
         })
         it('should solve full data', () => {
             const result = solveTask1(FULL_INPUT)
-            expect(result).toBe(4756718172);
+            expect(result).toBe(447);
         })
     });
     describe('Task 2', () => {
